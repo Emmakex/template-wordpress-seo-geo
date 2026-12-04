@@ -1,5 +1,14 @@
 # Template WordPress SEO + GEO
 
+<!-- emmakex-portfolio-overview:v1 -->
+> **EN:** WordPress SEO/GEO theme and planned independent management plugin.
+>
+> **ES:** Tema WordPress SEO/GEO y plugin de gestión independiente previsto.
+
+[Public portfolio](https://github.com/Emmakex/Emmakex/blob/main/docs/PORTFOLIO.md) · [Documentation standard](https://github.com/Emmakex/Emmakex/blob/main/docs/DOCUMENTATION_STANDARD.md)
+<!-- /emmakex-portfolio-overview -->
+
+
 This repository now defines a **two-product WordPress SEO/GEO portfolio** built for technically clean, multilingual websites designed for classic search engines and modern AI-assisted discovery.
 
 **SEO/GEO Theme** remains the self-contained presentation product: its SEO/GEO foundation ships inside the theme package and requires zero SEO/GEO plugins for the documented baseline.
